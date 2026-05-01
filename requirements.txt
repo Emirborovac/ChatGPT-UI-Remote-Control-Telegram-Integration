@@ -1,0 +1,5 @@
+aiogram>=3.4,<4
+camoufox[geoip]>=0.4
+python-dotenv>=1.0
+sounddevice>=0.4
+numpy>=1.24
